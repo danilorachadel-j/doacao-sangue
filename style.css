@@ -1,11 +1,11 @@
-body{
+body {
     margin: 0;
     background-color: rgb(53, 53, 53);
     background-image: url(assets/doacao_2.webp);
     background-size: cover;
 }
 
-.titulo{
+.titulo {
     color: white;
     justify-content: center;
     align-items: center;
@@ -15,17 +15,19 @@ body{
     background-color: rgb(167, 28, 28);
     margin-right: 200px;
     border-radius: 25px;
+    font-family: Comic Sans MS, Comic Sans, cursive;
+    font-size: large;
 
 }
 
-.head{
+.head {
     justify-content: center;
     align-items: center;
     display: flex;
 
 }
 
-#formDoacao{
+#formDoacao {
     justify-content: center;
     align-items: center;
     text-align: center;
@@ -36,12 +38,24 @@ body{
     margin-right: 700px;
     border-radius: 25px;
     box-shadow: 0px 0px 10px 1px black;
+    font-family: Comic Sans MS, Comic Sans, cursive;
+    font-size: large;
 }
 
-input, select {
-  background-color: rgba(255,255,255,0.6);
-  border: 2px solid #e05c00;
-  border-radius: 8px;
+input,
+select {
+    background-color: rgb(255, 255, 255);
+    border: 2px solid #c06a1a;
+    border-radius: 8px;
     width: 100%;
-  box-sizing: border-box
+    box-sizing: border-box
+}
+
+select {
+    width: 100px;
+    height: 50px;
+    border: 2px solid #333;
+    border-radius: 8px;
+    font-family: Comic Sans MS, Comic Sans, cursive;
+    font-size: large;
 }
