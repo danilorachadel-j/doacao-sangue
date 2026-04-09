@@ -1,11 +1,13 @@
 <!DOCTYPE html>
 <html lang="en">
+
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>DOAÇÃO DE SANGUE</title>
     <link rel="stylesheet" href="style.css">
 </head>
+
 <body>
     <div class="head">
         <img src="assets/sangue_2.png" width="150px" alt="">
@@ -15,29 +17,57 @@
         <img src="assets/sangue_2.png" width="150px" alt="">
     </div>
     <form id="formDoacao">
- <label for="nome">Nome completo:</label>
+        <label for="nome">Nome completo:</label>
         <br>
-        <input type="text" id="nome" >
+        <input type="text" id="nome">
         <br><br>
 
         <label for="email">Email principal:</label>
         <br>
-        <input type="email" id="email" >
+        <input type="email" id="email">
         <br><br>
 
         <label for="telefone">Telefone principal:</label>
         <br>
-        <input type="numero" id="telefone" >
+        <input type="numero" id="telefone">
         <br><br>
 
         <label for="peso">Peso total</label>
         <br>
-        <input type="numero" id="peso" >
+        <input type="numero" id="peso">
         <br><br>
 
-        <label for=""></label>
+        <label for="idade">Idade</label>
+        <br>
+        <input type="numero" id="idade">
+        <br><br>
+
+        <label for="cidade">Cidade</label>
+        <br>
+        <input type="text" id="cidade">
+        <br><br>
+        
+        <label for="estado">Estado</label>
+        <br>
+        <input type="text" id="estado">
+        <br><br>
+        
+        <label for="tipo">Tipo Sanguíneo</label>
+        <br><br>
+        <select name="tipo" id="Tipo">
+            <option value="A+">A+</option>
+            <option value="A-">A-</option>
+            <option value="B+">B+</option>
+            <option value="B-">B-</option>
+            <option value="AB+">AB+</option>
+            <option value="AB-">AB-</option>
+            <option value="O+">O+</option>
+            <option value="O-">O-</option>
+
+        </select>
     </form>
 
-    
+
 </body>
+
 </html>
