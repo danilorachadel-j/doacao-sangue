@@ -46,16 +46,18 @@ input,
 select {
     background-color: rgb(255, 255, 255);
     border: 2px solid #c06a1a;
-    border-radius: 8px;
+    border-radius: 10px;
     width: 100%;
-    box-sizing: border-box
+    box-sizing: border-box;
+    
 }
 
 select {
-    width: 100px;
+    width: 250px;
     height: 50px;
     border: 2px solid #333;
-    border-radius: 8px;
+    border-radius: 10px;
     font-family: Comic Sans MS, Comic Sans, cursive;
     font-size: large;
+
 }
